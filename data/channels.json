@@ -1,14 +1,15 @@
 [
   {
-    "id": "ch_812883",
+    "id": "ch_863658",
     "name": "Yasu🌺🌸",
     "platform": "tiktok",
     "url": "https://www.tiktok.com/@yasu52755",
     "thumbnailUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=800&auto=format&fit=crop",
-    "videoCount": 145,
-    "totalViews": 23047241,
-    "totalComments": 15164,
+    "videoCount": 146,
+    "totalViews": 23196403,
+    "totalComments": 15255,
     "videoIds": [
+      "tt_tt_7708953465226362230",
       "tt_tt_4090114549969038855",
       "tt_tt_6125536518709697450",
       "tt_tt_2699679460736281999",
@@ -164,33 +165,33 @@
       "videoUrl": "https://www.tiktok.com/@yasu52755",
       "publishedAt": "2026-10-17T14:35:31.281575+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:55:01.016521+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:10.738337+00:00",
     "mainCategory": "長岡まつり大花火大会",
-    "averageViews": 158946,
+    "averageViews": 158879,
     "engagementRate": 0.07,
     "channelType": "tiktoker",
     "rankByViews": 1,
     "rankByComments": 1,
-    "rankByAverageViews": 32
+    "rankByAverageViews": 30
   },
   {
-    "id": "ch_431502",
+    "id": "ch_649866",
     "name": "AQUA Geo Graphic",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC9Q3Z5SudK2JIwhYCXWDpvw",
     "thumbnailUrl": "https://i.ytimg.com/vi/BjmGf06FrkY/hqdefault.jpg",
     "videoCount": 18,
-    "totalViews": 16354069,
-    "totalComments": 9968,
+    "totalViews": 16357564,
+    "totalComments": 10003,
     "videoIds": [
-      "yt_Rl0su19IOZ4",
-      "yt_7XZEwipo7ik",
+      "yt_sp9ca_RDqNE",
       "yt_BjmGf06FrkY",
       "yt_0aaYtL4XIlI",
-      "yt_ft1KxKiCSZc",
-      "yt_s2Nq6X8UxNY",
-      "yt_sp9ca_RDqNE",
       "yt_2c2bJtx1KJY",
+      "yt_s2Nq6X8UxNY",
+      "yt_Rl0su19IOZ4",
+      "yt_7XZEwipo7ik",
+      "yt_ft1KxKiCSZc",
       "yt_nLyCt3ivI6k",
       "yt_NuQjs13h-2Q",
       "yt_G9yDQ1vJunM",
@@ -206,14 +207,14 @@
       "id": "yt_BjmGf06FrkY",
       "title": "[4K] 長岡花火 復興祈願フェニックス 5年間の集大成‼︎  8ヶ所から撮影 - Nagaoka Fireworks Phoenix Display Compilation -",
       "thumbnailUrl": "https://i.ytimg.com/vi/BjmGf06FrkY/hqdefault.jpg",
-      "viewCount": 5959955,
-      "commentCount": 3591,
+      "viewCount": 5960184,
+      "commentCount": 3587,
       "videoUrl": "https://www.youtube.com/watch?v=BjmGf06FrkY",
-      "publishedAt": "2026-12-10T01:54:58.263849+00:00"
+      "publishedAt": "2026-12-11T04:57:08.443731+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:54:58.975632+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:08.443773+00:00",
     "mainCategory": "全国有名花火大会",
-    "averageViews": 908559,
+    "averageViews": 908753,
     "engagementRate": 0.06,
     "channelType": "creator",
     "rankByViews": 2,
@@ -221,7 +222,7 @@
     "rankByAverageViews": 9
   },
   {
-    "id": "ch_549664",
+    "id": "ch_708503",
     "name": "ちゃんみな [CHANMINA]",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UConh1BwKagscq7EAP2Vng-g",
@@ -251,7 +252,7 @@
     "rankByAverageViews": 1
   },
   {
-    "id": "ch_300108",
+    "id": "ch_691387",
     "name": "Relaxation Time - 4K Amazing Relaxing Screensavers",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCMiW-YAIlZwVXp3Ip_akE_Q",
@@ -281,7 +282,7 @@
     "rankByAverageViews": 2
   },
   {
-    "id": "ch_762330",
+    "id": "ch_412129",
     "name": "katou sino",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCMhgtIXaDMyCMjaJ7sT8RKg",
@@ -311,7 +312,7 @@
     "rankByAverageViews": 3
   },
   {
-    "id": "ch_784774",
+    "id": "ch_127958",
     "name": "hiramu55bocaboca",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCmBjxfjzM1qG43KYc86m66w",
@@ -342,21 +343,22 @@
     "rankByAverageViews": 5
   },
   {
-    "id": "ch_950946",
+    "id": "ch_101614",
     "name": "Japan Explorers",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC2RZL3Ftu_lnV43zVrc3qOg",
     "thumbnailUrl": "https://i.ytimg.com/vi/cSJM78onjkA/hqdefault.jpg",
-    "videoCount": 16,
-    "totalViews": 4340059,
-    "totalComments": 2792,
+    "videoCount": 17,
+    "totalViews": 4451553,
+    "totalComments": 2859,
     "videoIds": [
       "yt_FNaZlbXkOzg",
-      "yt_TQ-fT4zBaqU",
       "yt_eQ4aF4VbWLg",
       "yt_1lgckpM9pXE",
+      "yt_maNOr7piliI",
       "yt_cSJM78onjkA",
       "yt_KMpTiN26z0M",
+      "yt_TQ-fT4zBaqU",
       "yt_GhA5yEH06kU",
       "yt_f6VAO2knw08",
       "yt_C8khuKZUgOI",
@@ -372,14 +374,14 @@
       "id": "yt_cSJM78onjkA",
       "title": "長岡花火 復興祈願花火フェニックス 2025 Nagaoka Fireworks Phoenix 8K60pHDR",
       "thumbnailUrl": "https://i.ytimg.com/vi/cSJM78onjkA/hqdefault.jpg",
-      "viewCount": 919142,
-      "commentCount": 556,
+      "viewCount": 919589,
+      "commentCount": 566,
       "videoUrl": "https://www.youtube.com/watch?v=cSJM78onjkA",
-      "publishedAt": "2026-12-10T01:54:58.263878+00:00"
+      "publishedAt": "2026-12-11T04:57:08.443708+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:54:58.975614+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:09.106090+00:00",
     "mainCategory": "大曲の花火（全国花火競技大会）",
-    "averageViews": 271253,
+    "averageViews": 261856,
     "engagementRate": 0.06,
     "channelType": "media",
     "rankByViews": 7,
@@ -387,14 +389,14 @@
     "rankByAverageViews": 19
   },
   {
-    "id": "ch_633020",
+    "id": "ch_81192",
     "name": "Japan Videography",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCUEON54Rd7Nc8qIYGXihlzg",
     "thumbnailUrl": "https://i.ytimg.com/vi/1GS6RG4i8YI/hqdefault.jpg",
     "videoCount": 1,
-    "totalViews": 4299476,
-    "totalComments": 2597,
+    "totalViews": 4299546,
+    "totalComments": 2598,
     "videoIds": [
       "yt_1GS6RG4i8YI"
     ],
@@ -402,14 +404,14 @@
       "id": "yt_1GS6RG4i8YI",
       "title": "世界一美しい日本の花火大会 4K高画質！1時間で巡る感動の芸術花火総集編 Beautiful Japanese Fireworks UHD",
       "thumbnailUrl": "https://i.ytimg.com/vi/1GS6RG4i8YI/hqdefault.jpg",
-      "viewCount": 4299476,
-      "commentCount": 2597,
+      "viewCount": 4299546,
+      "commentCount": 2598,
       "videoUrl": "https://www.youtube.com/watch?v=1GS6RG4i8YI",
-      "publishedAt": "2026-12-10T01:54:57.488758+00:00"
+      "publishedAt": "2026-12-11T04:57:07.631805+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:54:57.488758+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:07.631805+00:00",
     "mainCategory": "全国有名花火大会",
-    "averageViews": 4299476,
+    "averageViews": 4299546,
     "engagementRate": 0.06,
     "channelType": "media",
     "rankByViews": 8,
@@ -417,7 +419,7 @@
     "rankByAverageViews": 4
   },
   {
-    "id": "ch_947412",
+    "id": "ch_915702",
     "name": "Learn from the base",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCv8ZoZxvYcA3kEEl4Ct8J6w",
@@ -447,7 +449,7 @@
     "rankByAverageViews": 6
   },
   {
-    "id": "ch_963709",
+    "id": "ch_108145",
     "name": "1tsubame",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCUypKKKRf0VQlHJ7Eg5BXjQ",
@@ -480,7 +482,7 @@
     "rankByAverageViews": 15
   },
   {
-    "id": "ch_663358",
+    "id": "ch_896453",
     "name": "【NCT】エヌ・シィ・ティ",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCD9IbC6qsJrGqeXVs2gb46Q",
@@ -512,7 +514,7 @@
     "rankByAverageViews": 12
   },
   {
-    "id": "ch_489143",
+    "id": "ch_120977",
     "name": "Japan Fireworks Scenery (Insta)",
     "platform": "instagram",
     "url": "https://www.instagram.com/Japan Fireworks Scenery (Insta)/",
@@ -530,9 +532,9 @@
       "viewCount": 1240000,
       "commentCount": 890,
       "videoUrl": "https://www.instagram.com/reel/C8kP2Yqv12a/",
-      "publishedAt": "2026-12-10T01:55:01.446318+00:00"
+      "publishedAt": "2026-12-11T04:57:10.853911+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:55:01.446318+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:10.853911+00:00",
     "mainCategory": "長岡まつり大花火大会",
     "averageViews": 1240000,
     "engagementRate": 0.07,
@@ -542,7 +544,7 @@
     "rankByAverageViews": 7
   },
   {
-    "id": "ch_885692",
+    "id": "ch_462261",
     "name": "Hirox410",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCGyE7SF0H7fPzZJv_NCkd6A",
@@ -572,7 +574,7 @@
     "rankByAverageViews": 8
   },
   {
-    "id": "ch_314497",
+    "id": "ch_538210",
     "name": "熱海花火アーカイブ",
     "platform": "instagram",
     "url": "https://www.instagram.com/熱海花火アーカイブ/",
@@ -590,9 +592,9 @@
       "viewCount": 850000,
       "commentCount": 540,
       "videoUrl": "https://www.instagram.com/reel/C9X9h_9SO7Z/",
-      "publishedAt": "2026-12-10T01:55:01.446293+00:00"
+      "publishedAt": "2026-12-11T04:57:10.853880+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:55:01.446293+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:10.853880+00:00",
     "mainCategory": "熱海海上花火大会",
     "averageViews": 850000,
     "engagementRate": 0.06,
@@ -602,18 +604,18 @@
     "rankByAverageViews": 10
   },
   {
-    "id": "ch_57305",
+    "id": "ch_95106",
     "name": "中日新聞",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCfD9k0fXeyRlYiMHaBLzS3Q",
     "thumbnailUrl": "https://i.ytimg.com/vi/pwRZmX0f8a4/hqdefault.jpg",
     "videoCount": 6,
-    "totalViews": 696996,
-    "totalComments": 466,
+    "totalViews": 697144,
+    "totalComments": 465,
     "videoIds": [
       "yt_xkqw5YOEZ_8",
-      "yt_gr7svhEZ_mg",
       "yt_pwRZmX0f8a4",
+      "yt_gr7svhEZ_mg",
       "yt_GWIPODPLDms",
       "yt_1qolxNuSrxo",
       "yt_WR1NbTeVdMg"
@@ -622,14 +624,14 @@
       "id": "yt_pwRZmX0f8a4",
       "title": "【4K・広告なし】びわ湖大花火大会2024　湖面を彩る1万発の大輪　琵琶湖花火大会",
       "thumbnailUrl": "https://i.ytimg.com/vi/pwRZmX0f8a4/hqdefault.jpg",
-      "viewCount": 483835,
-      "commentCount": 303,
+      "viewCount": 483965,
+      "commentCount": 297,
       "videoUrl": "https://www.youtube.com/watch?v=pwRZmX0f8a4",
-      "publishedAt": "2026-12-09T08:23:21.905983+00:00"
+      "publishedAt": "2026-12-11T04:57:07.631826+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:54:57.488856+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:07.631864+00:00",
     "mainCategory": "全国有名花火大会",
-    "averageViews": 116166,
+    "averageViews": 116190,
     "engagementRate": 0.07,
     "channelType": "creator",
     "rankByViews": 15,
@@ -637,7 +639,7 @@
     "rankByAverageViews": 42
   },
   {
-    "id": "ch_117698",
+    "id": "ch_70435",
     "name": "きゃない【OFFICIAL CHANNEL】",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC5QvwJn4IHAnQcImGX03aPA",
@@ -668,7 +670,7 @@
     "rankByAverageViews": 17
   },
   {
-    "id": "ch_659878",
+    "id": "ch_829697",
     "name": "TOKYO Nightscape (インスタ)",
     "platform": "instagram",
     "url": "https://www.instagram.com/TOKYO Nightscape (インスタ)/",
@@ -686,9 +688,9 @@
       "viewCount": 620000,
       "commentCount": 380,
       "videoUrl": "https://www.instagram.com/reel/C7mN4Qpx98b/",
-      "publishedAt": "2026-12-10T01:55:01.446333+00:00"
+      "publishedAt": "2026-12-11T04:57:10.853932+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:55:01.446333+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:10.853932+00:00",
     "mainCategory": "隅田川花火大会",
     "averageViews": 620000,
     "engagementRate": 0.06,
@@ -698,7 +700,7 @@
     "rankByAverageViews": 11
   },
   {
-    "id": "ch_199512",
+    "id": "ch_548252",
     "name": "satake8080",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCgL5ahJWXfAC8It4xAep_GA",
@@ -732,14 +734,14 @@
     "rankByAverageViews": 39
   },
   {
-    "id": "ch_652010",
+    "id": "ch_116414",
     "name": "日本の祭さん。#日本を祭で元気に",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC2hKtZSijj1oXK7Oe4jUdgQ",
     "thumbnailUrl": "https://i.ytimg.com/vi/GeizhR78h8Q/hqdefault.jpg",
     "videoCount": 1,
-    "totalViews": 487631,
-    "totalComments": 293,
+    "totalViews": 487642,
+    "totalComments": 307,
     "videoIds": [
       "yt_GeizhR78h8Q"
     ],
@@ -747,29 +749,29 @@
       "id": "yt_GeizhR78h8Q",
       "title": "隅田川花火大会 Sumida River Fireworks Festival 2026【花火配信🎇】東京下町の夏の風物詩",
       "thumbnailUrl": "https://i.ytimg.com/vi/GeizhR78h8Q/hqdefault.jpg",
-      "viewCount": 487631,
-      "commentCount": 293,
+      "viewCount": 487642,
+      "commentCount": 307,
       "videoUrl": "https://www.youtube.com/watch?v=GeizhR78h8Q",
-      "publishedAt": "2026-12-10T01:54:59.784737+00:00"
+      "publishedAt": "2026-12-11T04:57:09.771200+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:54:59.784737+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:09.771200+00:00",
     "mainCategory": "隅田川花火大会",
-    "averageViews": 487631,
+    "averageViews": 487642,
     "engagementRate": 0.06,
     "channelType": "creator",
     "rankByViews": 19,
-    "rankByComments": 21,
+    "rankByComments": 20,
     "rankByAverageViews": 13
   },
   {
-    "id": "ch_731434",
+    "id": "ch_740675",
     "name": "お祭り男 / Festival Freak",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC8lBOMK1aGgLtvpOjkza48Q",
     "thumbnailUrl": "https://i.ytimg.com/vi/les3ffdIlW8/hqdefault.jpg",
     "videoCount": 4,
-    "totalViews": 486732,
-    "totalComments": 317,
+    "totalViews": 486752,
+    "totalComments": 334,
     "videoIds": [
       "yt_0aQa_vD5SU8",
       "yt_les3ffdIlW8",
@@ -785,9 +787,9 @@
       "videoUrl": "https://www.youtube.com/watch?v=les3ffdIlW8",
       "publishedAt": "2026-12-04T20:07:22.975265+00:00"
     },
-    "latestPublishedAt": "2026-12-09T08:23:23.156333+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:09.106051+00:00",
     "mainCategory": "大曲の花火（全国花火競技大会）",
-    "averageViews": 121683,
+    "averageViews": 121688,
     "engagementRate": 0.07,
     "channelType": "creator",
     "rankByViews": 20,
@@ -795,7 +797,7 @@
     "rankByAverageViews": 40
   },
   {
-    "id": "ch_148819",
+    "id": "ch_655265",
     "name": "Yatsugatake21_4K_Japan",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCLJdRJVtwkUwFtp8_d6x2Yg",
@@ -822,11 +824,11 @@
     "engagementRate": 0.06,
     "channelType": "media",
     "rankByViews": 21,
-    "rankByComments": 20,
+    "rankByComments": 21,
     "rankByAverageViews": 22
   },
   {
-    "id": "ch_180048",
+    "id": "ch_117068",
     "name": "琵琶湖花火ファン (Instagram)",
     "platform": "instagram",
     "url": "https://www.instagram.com/琵琶湖花火ファン (Instagram)/",
@@ -844,9 +846,9 @@
       "viewCount": 450000,
       "commentCount": 290,
       "videoUrl": "https://www.instagram.com/reel/C9aB5C_y12z/",
-      "publishedAt": "2026-12-10T01:55:01.446349+00:00"
+      "publishedAt": "2026-12-11T04:57:10.853953+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:55:01.446349+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:10.853953+00:00",
     "mainCategory": "びわ湖大花火大会",
     "averageViews": 450000,
     "engagementRate": 0.06,
@@ -856,7 +858,7 @@
     "rankByAverageViews": 14
   },
   {
-    "id": "ch_690443",
+    "id": "ch_403443",
     "name": "18歲u7夢",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCAz9OPvXF6Xeo-kr_SDl1ew",
@@ -887,7 +889,7 @@
     "rankByAverageViews": 25
   },
   {
-    "id": "ch_594789",
+    "id": "ch_511311",
     "name": "MBS NEWS",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCkKJhKO73xF1pK5h9R82ZGQ",
@@ -914,57 +916,18 @@
     "engagementRate": 0.07,
     "channelType": "media",
     "rankByViews": 24,
-    "rankByComments": 25,
-    "rankByAverageViews": 27
-  },
-  {
-    "id": "ch_227169",
-    "name": "花火アーカイブ",
-    "platform": "youtube",
-    "url": "https://www.youtube.com/results?search_query=%E8%8A%B1%E7%81%AB%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96",
-    "thumbnailUrl": "https://i.ytimg.com/vi/maNOr7piliI/hqdefault.jpg",
-    "videoCount": 10,
-    "totalViews": 350000,
-    "totalComments": 283,
-    "videoIds": [
-      "yt_maNOr7piliI",
-      "yt_1PWqx1T1EhA",
-      "yt_XAdloqJkoZI",
-      "yt_6ZLRxRmgKHM",
-      "yt_JQythLJT2Uc",
-      "yt_NGjlMpOCDxI",
-      "yt__Kp5OuCb5HA",
-      "yt_z1Wpcn9CHTI",
-      "yt_MAiaWk6cyIE",
-      "yt_4AvfzlQhKqE"
-    ],
-    "topVideo": {
-      "id": "yt_maNOr7piliI",
-      "title": "長岡花火 2026 復興祈願花火フェニックス | Nagaoka Fireworks Phoenix 2026 8K60pHDR",
-      "thumbnailUrl": "https://i.ytimg.com/vi/maNOr7piliI/hqdefault.jpg",
-      "viewCount": 35000,
-      "commentCount": 25,
-      "videoUrl": "https://www.youtube.com/watch?v=maNOr7piliI",
-      "publishedAt": "2026-12-09T08:23:22.576462+00:00"
-    },
-    "latestPublishedAt": "2026-12-09T08:23:22.576462+00:00",
-    "mainCategory": "日本の花火厳選",
-    "averageViews": 35000,
-    "engagementRate": 0.08,
-    "channelType": "media",
-    "rankByViews": 25,
     "rankByComments": 23,
-    "rankByAverageViews": 60
+    "rankByAverageViews": 26
   },
   {
-    "id": "ch_417767",
+    "id": "ch_302730",
     "name": "CHILLOUTPLANET",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCh55pp34VSRC_tXf8hF-sZw",
     "thumbnailUrl": "https://i.ytimg.com/vi/ZpiHKFdKduo/hqdefault.jpg",
     "videoCount": 6,
-    "totalViews": 335705,
-    "totalComments": 275,
+    "totalViews": 335716,
+    "totalComments": 265,
     "videoIds": [
       "yt_5BcfDLWByf8",
       "yt_kwLWtMM-SQk",
@@ -982,17 +945,17 @@
       "videoUrl": "https://www.youtube.com/watch?v=ZpiHKFdKduo",
       "publishedAt": "2026-11-18T19:42:50.389977+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:54:59.784765+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:09.771236+00:00",
     "mainCategory": "隅田川花火大会",
-    "averageViews": 55950,
+    "averageViews": 55952,
     "engagementRate": 0.08,
     "channelType": "creator",
-    "rankByViews": 26,
+    "rankByViews": 25,
     "rankByComments": 24,
     "rankByAverageViews": 50
   },
   {
-    "id": "ch_207082",
+    "id": "ch_816332",
     "name": "エキテンチャンネル",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC3pem9SX0jNZfSK2svUxtyw",
@@ -1017,12 +980,12 @@
     "averageViews": 327945,
     "engagementRate": 0.06,
     "channelType": "creator",
-    "rankByViews": 27,
+    "rankByViews": 26,
     "rankByComments": 27,
     "rankByAverageViews": 16
   },
   {
-    "id": "ch_703328",
+    "id": "ch_521285",
     "name": "endsfireworks99",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCmhmQI9ZqTBX3_0sRXIC7Tg",
@@ -1048,12 +1011,50 @@
     "averageViews": 162612,
     "engagementRate": 0.06,
     "channelType": "creator",
-    "rankByViews": 28,
+    "rankByViews": 27,
     "rankByComments": 28,
-    "rankByAverageViews": 31
+    "rankByAverageViews": 29
   },
   {
-    "id": "ch_999095",
+    "id": "ch_570609",
+    "name": "花火アーカイブ",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/results?search_query=%E8%8A%B1%E7%81%AB%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96",
+    "thumbnailUrl": "https://i.ytimg.com/vi/1PWqx1T1EhA/hqdefault.jpg",
+    "videoCount": 9,
+    "totalViews": 315000,
+    "totalComments": 258,
+    "videoIds": [
+      "yt_1PWqx1T1EhA",
+      "yt_XAdloqJkoZI",
+      "yt_6ZLRxRmgKHM",
+      "yt_JQythLJT2Uc",
+      "yt_NGjlMpOCDxI",
+      "yt__Kp5OuCb5HA",
+      "yt_z1Wpcn9CHTI",
+      "yt_MAiaWk6cyIE",
+      "yt_4AvfzlQhKqE"
+    ],
+    "topVideo": {
+      "id": "yt_1PWqx1T1EhA",
+      "title": "大曲の花火2026 全国花火競技大会 ライブ配信｜Omagari Fireworks Festival 4KHDR",
+      "thumbnailUrl": "https://i.ytimg.com/vi/1PWqx1T1EhA/hqdefault.jpg",
+      "viewCount": 35000,
+      "commentCount": 22,
+      "videoUrl": "https://www.youtube.com/watch?v=1PWqx1T1EhA",
+      "publishedAt": "2026-12-05T05:01:56.912977+00:00"
+    },
+    "latestPublishedAt": "2026-12-05T05:01:56.912977+00:00",
+    "mainCategory": "日本の花火厳選",
+    "averageViews": 35000,
+    "engagementRate": 0.08,
+    "channelType": "media",
+    "rankByViews": 28,
+    "rankByComments": 25,
+    "rankByAverageViews": 60
+  },
+  {
+    "id": "ch_171681",
     "name": "GoPro",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCqhnX4jA0A5paNd1v-zEysw",
@@ -1083,7 +1084,7 @@
     "rankByAverageViews": 18
   },
   {
-    "id": "ch_16996",
+    "id": "ch_102016",
     "name": "ウェザーニュース",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCNsidkYpIAQ4QaufptQBPHQ",
@@ -1114,7 +1115,7 @@
     "rankByAverageViews": 37
   },
   {
-    "id": "ch_409593",
+    "id": "ch_397930",
     "name": "【TKG】 39",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCkj-pTnXayewsIuYZi2Ll_A",
@@ -1144,14 +1145,14 @@
     "rankByAverageViews": 20
   },
   {
-    "id": "ch_726063",
+    "id": "ch_258318",
     "name": "Discover Nippon",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC2TVKHmfay8tpr_kii8xGRw",
     "thumbnailUrl": "https://i.ytimg.com/vi/3gIW82Z1MqM/hqdefault.jpg",
     "videoCount": 1,
-    "totalViews": 237865,
-    "totalComments": 146,
+    "totalViews": 237866,
+    "totalComments": 154,
     "videoIds": [
       "yt_3gIW82Z1MqM"
     ],
@@ -1159,14 +1160,14 @@
       "id": "yt_3gIW82Z1MqM",
       "title": "4K 隅田川花火大会  東京の夏 浅草観光  Sumida River Fireworks Tokyo trip 夏祭り 旅行  Asakusa Travel",
       "thumbnailUrl": "https://i.ytimg.com/vi/3gIW82Z1MqM/hqdefault.jpg",
-      "viewCount": 237865,
-      "commentCount": 146,
+      "viewCount": 237866,
+      "commentCount": 154,
       "videoUrl": "https://www.youtube.com/watch?v=3gIW82Z1MqM",
-      "publishedAt": "2026-12-10T01:54:59.784783+00:00"
+      "publishedAt": "2026-12-11T04:57:09.771258+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:54:59.784783+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:09.771258+00:00",
     "mainCategory": "隅田川花火大会",
-    "averageViews": 237865,
+    "averageViews": 237866,
     "engagementRate": 0.06,
     "channelType": "creator",
     "rankByViews": 32,
@@ -1174,7 +1175,7 @@
     "rankByAverageViews": 21
   },
   {
-    "id": "ch_191690",
+    "id": "ch_953097",
     "name": "Guiano",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCAwt148qKLXzPF3LHfN76Bw",
@@ -1204,7 +1205,7 @@
     "rankByAverageViews": 23
   },
   {
-    "id": "ch_119589",
+    "id": "ch_783235",
     "name": "HANABI",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCz-xKxYhhdlSSQnl-kqEoyQ",
@@ -1234,67 +1235,7 @@
     "rankByAverageViews": 24
   },
   {
-    "id": "ch_548766",
-    "name": "長岡花火ファン",
-    "platform": "tiktok",
-    "url": "https://www.tiktok.com/@長岡花火ファン",
-    "thumbnailUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=800&auto=format&fit=crop",
-    "videoCount": 1,
-    "totalViews": 195702,
-    "totalComments": 119,
-    "videoIds": [
-      "tt_7262804593450372353"
-    ],
-    "topVideo": {
-      "id": "tt_7262804593450372353",
-      "title": "視界180度を超える復興祈願花火フェニックスの迫力！鳥肌が止まらない… #長岡花火 #フェニックス",
-      "thumbnailUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=800&auto=format&fit=crop",
-      "viewCount": 195702,
-      "commentCount": 119,
-      "videoUrl": "https://www.tiktok.com/@nagaoka_fan/video/7262804593450372353",
-      "publishedAt": "2026-12-10T01:55:01.278081+00:00"
-    },
-    "latestPublishedAt": "2026-12-10T01:55:01.278081+00:00",
-    "mainCategory": "長岡まつり大花火大会",
-    "averageViews": 195702,
-    "engagementRate": 0.06,
-    "channelType": "tiktoker",
-    "rankByViews": 35,
-    "rankByComments": 37,
-    "rankByAverageViews": 26
-  },
-  {
-    "id": "ch_168208",
-    "name": "Japan Night View",
-    "platform": "tiktok",
-    "url": "https://www.tiktok.com/@Japan Night View",
-    "thumbnailUrl": "https://images.unsplash.com/photo-1531306728370-e2ebd9d7bb99?w=800&auto=format&fit=crop",
-    "videoCount": 1,
-    "totalViews": 188765,
-    "totalComments": 118,
-    "videoIds": [
-      "tt_7271928401928374529"
-    ],
-    "topVideo": {
-      "id": "tt_7271928401928374529",
-      "title": "大曲の花火！最高峰の技術が詰まった光と音楽のシンフォニー #大曲の花火 #花火競技大会",
-      "thumbnailUrl": "https://images.unsplash.com/photo-1531306728370-e2ebd9d7bb99?w=800&auto=format&fit=crop",
-      "viewCount": 188765,
-      "commentCount": 118,
-      "videoUrl": "https://www.tiktok.com/@japan_night_view/video/7271928401928374529",
-      "publishedAt": "2026-12-10T01:55:01.446112+00:00"
-    },
-    "latestPublishedAt": "2026-12-10T01:55:01.446112+00:00",
-    "mainCategory": "大曲の花火（全国花火競技大会）",
-    "averageViews": 188765,
-    "engagementRate": 0.06,
-    "channelType": "tiktoker",
-    "rankByViews": 36,
-    "rankByComments": 38,
-    "rankByAverageViews": 28
-  },
-  {
-    "id": "ch_974157",
+    "id": "ch_583311",
     "name": "J:COMチャンネル・J:テレ",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCblauYICxVZwZoACxUBt_UA",
@@ -1321,12 +1262,12 @@
     "averageViews": 60925,
     "engagementRate": 0.07,
     "channelType": "creator",
-    "rankByViews": 37,
+    "rankByViews": 35,
     "rankByComments": 36,
     "rankByAverageViews": 49
   },
   {
-    "id": "ch_182740",
+    "id": "ch_669755",
     "name": "ONLY in JAPAN * GO",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCDsvL48jluG3tvlyurB4K3g",
@@ -1351,12 +1292,12 @@
     "averageViews": 176521,
     "engagementRate": 0.06,
     "channelType": "media",
-    "rankByViews": 38,
-    "rankByComments": 42,
-    "rankByAverageViews": 29
+    "rankByViews": 36,
+    "rankByComments": 39,
+    "rankByAverageViews": 27
   },
   {
-    "id": "ch_195042",
+    "id": "ch_850951",
     "name": "CHANNEL TokyoTown",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCfY-A_dkXI8gse1uOe9SqGg",
@@ -1382,12 +1323,12 @@
     "averageViews": 88018,
     "engagementRate": 0.06,
     "channelType": "creator",
-    "rankByViews": 39,
-    "rankByComments": 40,
+    "rankByViews": 37,
+    "rankByComments": 37,
     "rankByAverageViews": 44
   },
   {
-    "id": "ch_25580",
+    "id": "ch_646181",
     "name": "ぷりん",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCRaRt6u5cEFPUyo5Mny1t1g",
@@ -1412,12 +1353,12 @@
     "averageViews": 172470,
     "engagementRate": 0.06,
     "channelType": "creator",
-    "rankByViews": 40,
-    "rankByComments": 43,
-    "rankByAverageViews": 30
+    "rankByViews": 38,
+    "rankByComments": 40,
+    "rankByAverageViews": 28
   },
   {
-    "id": "ch_138740",
+    "id": "ch_332396",
     "name": "Machiko",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCG2AGsR2IadUiNO65t5oDVg",
@@ -1442,12 +1383,12 @@
     "averageViews": 158766,
     "engagementRate": 0.06,
     "channelType": "creator",
-    "rankByViews": 41,
-    "rankByComments": 44,
-    "rankByAverageViews": 33
+    "rankByViews": 39,
+    "rankByComments": 42,
+    "rankByAverageViews": 31
   },
   {
-    "id": "ch_115628",
+    "id": "ch_292782",
     "name": "Trip Meditation - relaxing music & 4k video",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCvdlpyp8ILevZ9UxJHuJzhA",
@@ -1472,12 +1413,42 @@
     "averageViews": 158212,
     "engagementRate": 0.07,
     "channelType": "creator",
-    "rankByViews": 42,
-    "rankByComments": 41,
-    "rankByAverageViews": 34
+    "rankByViews": 40,
+    "rankByComments": 38,
+    "rankByAverageViews": 32
   },
   {
-    "id": "ch_836871",
+    "id": "ch_845035",
+    "name": "Japan Fireworks",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@Japan Fireworks",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1498931299472-f7a63a5a1cfa?w=800&auto=format&fit=crop",
+    "videoCount": 1,
+    "totalViews": 157692,
+    "totalComments": 106,
+    "videoIds": [
+      "tt_7257912440156376322"
+    ],
+    "topVideo": {
+      "id": "tt_7257912440156376322",
+      "title": "日本屈指の美しさ！夜空に咲く巨大な大輪スターマイン🎆 #花火 #fireworks #花火大会 #japan",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1498931299472-f7a63a5a1cfa?w=800&auto=format&fit=crop",
+      "viewCount": 157692,
+      "commentCount": 106,
+      "videoUrl": "https://www.tiktok.com/@fireworks_japan/video/7257912440156376322",
+      "publishedAt": "2026-12-11T04:57:10.783386+00:00"
+    },
+    "latestPublishedAt": "2026-12-11T04:57:10.783386+00:00",
+    "mainCategory": "全国有名花火大会",
+    "averageViews": 157692,
+    "engagementRate": 0.07,
+    "channelType": "tiktoker",
+    "rankByViews": 41,
+    "rankByComments": 41,
+    "rankByAverageViews": 33
+  },
+  {
+    "id": "ch_955997",
     "name": "だまっぴーdamappy",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCDjGWH2jsnLutqsWaCqb4Hg",
@@ -1502,12 +1473,12 @@
     "averageViews": 147457,
     "engagementRate": 0.06,
     "channelType": "creator",
-    "rankByViews": 43,
-    "rankByComments": 46,
-    "rankByAverageViews": 35
+    "rankByViews": 42,
+    "rankByComments": 45,
+    "rankByAverageViews": 34
   },
   {
-    "id": "ch_627310",
+    "id": "ch_258254",
     "name": "日テレNEWS",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCuTAXTexrhetbOe3zgskJBQ",
@@ -1535,12 +1506,42 @@
     "averageViews": 36756,
     "engagementRate": 0.09,
     "channelType": "media",
-    "rankByViews": 44,
+    "rankByViews": 43,
     "rankByComments": 34,
     "rankByAverageViews": 59
   },
   {
-    "id": "ch_829426",
+    "id": "ch_202656",
+    "name": "長岡花火ファン",
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@長岡花火ファン",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=800&auto=format&fit=crop",
+    "videoCount": 1,
+    "totalViews": 144866,
+    "totalComments": 92,
+    "videoIds": [
+      "tt_7262804593450372353"
+    ],
+    "topVideo": {
+      "id": "tt_7262804593450372353",
+      "title": "視界180度を超える復興祈願花火フェニックスの迫力！鳥肌が止まらない… #長岡花火 #フェニックス",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=800&auto=format&fit=crop",
+      "viewCount": 144866,
+      "commentCount": 92,
+      "videoUrl": "https://www.tiktok.com/@nagaoka_fan/video/7262804593450372353",
+      "publishedAt": "2026-12-11T04:57:10.821605+00:00"
+    },
+    "latestPublishedAt": "2026-12-11T04:57:10.821605+00:00",
+    "mainCategory": "長岡まつり大花火大会",
+    "averageViews": 144866,
+    "engagementRate": 0.06,
+    "channelType": "tiktoker",
+    "rankByViews": 44,
+    "rankByComments": 44,
+    "rankByAverageViews": 35
+  },
+  {
+    "id": "ch_72966",
     "name": "ANNnewsCH",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCGCZAYq5Xxojl_tSXcVJhiQ",
@@ -1566,41 +1567,41 @@
     "engagementRate": 0.06,
     "channelType": "media",
     "rankByViews": 45,
-    "rankByComments": 45,
+    "rankByComments": 43,
     "rankByAverageViews": 36
   },
   {
-    "id": "ch_531312",
-    "name": "Japan Fireworks",
+    "id": "ch_594991",
+    "name": "Japan Night View",
     "platform": "tiktok",
-    "url": "https://www.tiktok.com/@Japan Fireworks",
-    "thumbnailUrl": "https://images.unsplash.com/photo-1498931299472-f7a63a5a1cfa?w=800&auto=format&fit=crop",
+    "url": "https://www.tiktok.com/@Japan Night View",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1531306728370-e2ebd9d7bb99?w=800&auto=format&fit=crop",
     "videoCount": 1,
-    "totalViews": 128366,
-    "totalComments": 83,
+    "totalViews": 127070,
+    "totalComments": 86,
     "videoIds": [
-      "tt_7257912440156376322"
+      "tt_7271928401928374529"
     ],
     "topVideo": {
-      "id": "tt_7257912440156376322",
-      "title": "日本屈指の美しさ！夜空に咲く巨大な大輪スターマイン🎆 #花火 #fireworks #花火大会 #japan",
-      "thumbnailUrl": "https://images.unsplash.com/photo-1498931299472-f7a63a5a1cfa?w=800&auto=format&fit=crop",
-      "viewCount": 128366,
-      "commentCount": 83,
-      "videoUrl": "https://www.tiktok.com/@fireworks_japan/video/7257912440156376322",
-      "publishedAt": "2026-12-10T01:55:01.147055+00:00"
+      "id": "tt_7271928401928374529",
+      "title": "大曲の花火！最高峰の技術が詰まった光と音楽のシンフォニー #大曲の花火 #花火競技大会",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1531306728370-e2ebd9d7bb99?w=800&auto=format&fit=crop",
+      "viewCount": 127070,
+      "commentCount": 86,
+      "videoUrl": "https://www.tiktok.com/@japan_night_view/video/7271928401928374529",
+      "publishedAt": "2026-12-11T04:57:10.853652+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:55:01.147055+00:00",
-    "mainCategory": "全国有名花火大会",
-    "averageViews": 128366,
-    "engagementRate": 0.06,
+    "latestPublishedAt": "2026-12-11T04:57:10.853652+00:00",
+    "mainCategory": "大曲の花火（全国花火競技大会）",
+    "averageViews": 127070,
+    "engagementRate": 0.07,
     "channelType": "tiktoker",
     "rankByViews": 46,
-    "rankByComments": 47,
+    "rankByComments": 46,
     "rankByAverageViews": 38
   },
   {
-    "id": "ch_461692",
+    "id": "ch_263210",
     "name": "CodyBPyrotechnics",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC8W9jxxFQBLM09yyd8iazlQ",
@@ -1626,21 +1627,21 @@
     "engagementRate": 0.07,
     "channelType": "creator",
     "rankByViews": 47,
-    "rankByComments": 48,
+    "rankByComments": 47,
     "rankByAverageViews": 41
   },
   {
-    "id": "ch_996796",
+    "id": "ch_624205",
     "name": "DIRECT Kaneko",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCnaF0tyAcaXjy00xbUrrbWg",
     "thumbnailUrl": "https://i.ytimg.com/vi/6Mvdr7NfdzM/hqdefault.jpg",
     "videoCount": 2,
-    "totalViews": 98004,
-    "totalComments": 66,
+    "totalViews": 98021,
+    "totalComments": 64,
     "videoIds": [
-      "yt_6Mvdr7NfdzM",
-      "yt_WaI9VPiUuVo"
+      "yt_WaI9VPiUuVo",
+      "yt_6Mvdr7NfdzM"
     ],
     "topVideo": {
       "id": "yt_6Mvdr7NfdzM",
@@ -1651,9 +1652,9 @@
       "videoUrl": "https://www.youtube.com/watch?v=6Mvdr7NfdzM",
       "publishedAt": "2026-12-08T22:44:45.266664+00:00"
     },
-    "latestPublishedAt": "2026-12-08T22:44:45.266664+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:09.106111+00:00",
     "mainCategory": "大曲の花火（全国花火競技大会）",
-    "averageViews": 49002,
+    "averageViews": 49010,
     "engagementRate": 0.07,
     "channelType": "creator",
     "rankByViews": 48,
@@ -1661,7 +1662,7 @@
     "rankByAverageViews": 54
   },
   {
-    "id": "ch_375232",
+    "id": "ch_650297",
     "name": "SuperCCB",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCGyw2oTJA7e1V2aCYwmiIQw",
@@ -1687,11 +1688,11 @@
     "engagementRate": 0.08,
     "channelType": "creator",
     "rankByViews": 49,
-    "rankByComments": 49,
+    "rankByComments": 48,
     "rankByAverageViews": 43
   },
   {
-    "id": "ch_951115",
+    "id": "ch_327485",
     "name": "kenty_cook",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCb58mfa8JEkT7Oak1EG0SLw",
@@ -1721,7 +1722,7 @@
     "rankByAverageViews": 45
   },
   {
-    "id": "ch_722922",
+    "id": "ch_260693",
     "name": "メ〜テレニュース",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCWnOKASPkCBEL-_O8odMvtg",
@@ -1751,7 +1752,7 @@
     "rankByAverageViews": 46
   },
   {
-    "id": "ch_503981",
+    "id": "ch_499812",
     "name": "lexycat - Topic",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC_p6qvvywr3Bt8vW5wi1paw",
@@ -1781,7 +1782,7 @@
     "rankByAverageViews": 47
   },
   {
-    "id": "ch_143967",
+    "id": "ch_757502",
     "name": "ちんあなご",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC-iKt6xd8uD-8_kXRfPY7Jw",
@@ -1811,7 +1812,7 @@
     "rankByAverageViews": 48
   },
   {
-    "id": "ch_719207",
+    "id": "ch_56664",
     "name": "くるり ",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC_ZrBoNl9qiwp3oths9LcUA",
@@ -1837,11 +1838,11 @@
     "engagementRate": 0.07,
     "channelType": "creator",
     "rankByViews": 54,
-    "rankByComments": 57,
+    "rankByComments": 58,
     "rankByAverageViews": 51
   },
   {
-    "id": "ch_978183",
+    "id": "ch_446015",
     "name": "歡歡",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCIzYcSEUoUjbXzTox9BEmAA",
@@ -1867,11 +1868,11 @@
     "engagementRate": 0.07,
     "channelType": "creator",
     "rankByViews": 55,
-    "rankByComments": 56,
+    "rankByComments": 57,
     "rankByAverageViews": 52
   },
   {
-    "id": "ch_600816",
+    "id": "ch_934849",
     "name": "瓶顆旅居日本中",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC2Hw82qThyja9Y51K1YzhvQ",
@@ -1901,7 +1902,7 @@
     "rankByAverageViews": 53
   },
   {
-    "id": "ch_365684",
+    "id": "ch_663283",
     "name": "Aki’s D",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCBuMZwvW2GlsWIpo82msSWw",
@@ -1931,7 +1932,7 @@
     "rankByAverageViews": 55
   },
   {
-    "id": "ch_280163",
+    "id": "ch_461098",
     "name": "ポリ",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCjI7zsGUUBvcrsgI76-5sKw",
@@ -1957,11 +1958,11 @@
     "engagementRate": 0.08,
     "channelType": "creator",
     "rankByViews": 58,
-    "rankByComments": 60,
+    "rankByComments": 61,
     "rankByAverageViews": 56
   },
   {
-    "id": "ch_156323",
+    "id": "ch_964739",
     "name": "OPEN MIC by JIM BEAM",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC1z2nYFeSleV9iKSSlc-afQ",
@@ -1987,11 +1988,11 @@
     "engagementRate": 0.1,
     "channelType": "creator",
     "rankByViews": 59,
-    "rankByComments": 55,
+    "rankByComments": 56,
     "rankByAverageViews": 57
   },
   {
-    "id": "ch_800330",
+    "id": "ch_275469",
     "name": "takiii_photography",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCfi1CSz0lh9Q8CRrjvChFBg",
@@ -2017,11 +2018,11 @@
     "engagementRate": 0.1,
     "channelType": "creator",
     "rankByViews": 60,
-    "rankByComments": 58,
+    "rankByComments": 59,
     "rankByAverageViews": 58
   },
   {
-    "id": "ch_381636",
+    "id": "ch_328216",
     "name": "千光寺山ロープウェイ",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC8RtSgWxyqdtPbGQfXk3mjw",
@@ -2051,7 +2052,7 @@
     "rankByAverageViews": 61
   },
   {
-    "id": "ch_977082",
+    "id": "ch_636360",
     "name": "アメリとゆかりの手帖",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCsJc9a_aziRuKC9WsnAkFiQ",
@@ -2081,7 +2082,7 @@
     "rankByAverageViews": 62
   },
   {
-    "id": "ch_33819",
+    "id": "ch_405984",
     "name": "にゃんこに花火に、その他の日常に非日常の日々チャンネル",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCR34jcCQvAYlhS3nub36axw",
@@ -2107,11 +2108,11 @@
     "engagementRate": 0.07,
     "channelType": "creator",
     "rankByViews": 63,
-    "rankByComments": 78,
+    "rankByComments": 77,
     "rankByAverageViews": 63
   },
   {
-    "id": "ch_460889",
+    "id": "ch_573511",
     "name": "船宿あみ清",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCuS18SHV5Nhqi9OtreOBmnA",
@@ -2137,11 +2138,11 @@
     "engagementRate": 0.1,
     "channelType": "creator",
     "rankByViews": 64,
-    "rankByComments": 61,
+    "rankByComments": 62,
     "rankByAverageViews": 64
   },
   {
-    "id": "ch_963758",
+    "id": "ch_59985",
     "name": "中国四川广播电视台 China SiChuanTV Official Channel—欢迎订阅!",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCT_o3s19ejpRw-Q-5Dp7Sqw",
@@ -2167,11 +2168,11 @@
     "engagementRate": 0.11,
     "channelType": "official",
     "rankByViews": 65,
-    "rankByComments": 59,
+    "rankByComments": 60,
     "rankByAverageViews": 65
   },
   {
-    "id": "ch_5300",
+    "id": "ch_957543",
     "name": "plum1853",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC906fqi1jCgcR3rJ4MrEs-w",
@@ -2201,7 +2202,7 @@
     "rankByAverageViews": 66
   },
   {
-    "id": "ch_38097",
+    "id": "ch_25845",
     "name": "東京の街を歩く",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCdlh9tjWy7KBGjrplJ7sLdg",
@@ -2228,11 +2229,11 @@
     "engagementRate": 0.09,
     "channelType": "creator",
     "rankByViews": 67,
-    "rankByComments": 73,
+    "rankByComments": 72,
     "rankByAverageViews": 79
   },
   {
-    "id": "ch_853938",
+    "id": "ch_550504",
     "name": "Japan Travel Walk",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCEIyK0qlofzDykYBKGrwi5Q",
@@ -2262,7 +2263,7 @@
     "rankByAverageViews": 67
   },
   {
-    "id": "ch_236234",
+    "id": "ch_177959",
     "name": "Tokyo Views LIVE",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCaaSp7JYkACHR-Sr-p3OHeQ",
@@ -2292,7 +2293,7 @@
     "rankByAverageViews": 68
   },
   {
-    "id": "ch_364013",
+    "id": "ch_781619",
     "name": "Takahiro Taguchi 田口隆寛　ぐっちーチャンネル",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCuCuSksd00t43-Tq4DaNN9Q",
@@ -2322,7 +2323,7 @@
     "rankByAverageViews": 69
   },
   {
-    "id": "ch_202927",
+    "id": "ch_131337",
     "name": "koma_205 Fireworks",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCgxiVU89VWSCFeI91JT3Tog",
@@ -2354,7 +2355,7 @@
     "rankByAverageViews": 86
   },
   {
-    "id": "ch_70170",
+    "id": "ch_435059",
     "name": "Sony",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCVjS9AuBloqJJjhsy3vIfug",
@@ -2380,11 +2381,11 @@
     "engagementRate": 0.11,
     "channelType": "creator",
     "rankByViews": 72,
-    "rankByComments": 76,
+    "rankByComments": 75,
     "rankByAverageViews": 70
   },
   {
-    "id": "ch_414246",
+    "id": "ch_973889",
     "name": "Seiji Igusa 2nd Channel",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCaRNZPguH4Pb3Lz_VR3Fj9Q",
@@ -2410,18 +2411,18 @@
     "engagementRate": 0.12,
     "channelType": "creator",
     "rankByViews": 73,
-    "rankByComments": 74,
+    "rankByComments": 73,
     "rankByAverageViews": 71
   },
   {
-    "id": "ch_492564",
+    "id": "ch_795278",
     "name": "CAPSULE",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC6_nCTeHCfZMJ9_Ae1nOW3g",
     "thumbnailUrl": "https://i.ytimg.com/vi/8GoYra3JRAc/hqdefault.jpg",
     "videoCount": 1,
-    "totalViews": 21357,
-    "totalComments": 28,
+    "totalViews": 21406,
+    "totalComments": 22,
     "videoIds": [
       "yt_8GoYra3JRAc"
     ],
@@ -2429,22 +2430,22 @@
       "id": "yt_8GoYra3JRAc",
       "title": "花火",
       "thumbnailUrl": "https://i.ytimg.com/vi/8GoYra3JRAc/hqdefault.jpg",
-      "viewCount": 21357,
-      "commentCount": 28,
+      "viewCount": 21406,
+      "commentCount": 22,
       "videoUrl": "https://www.youtube.com/watch?v=8GoYra3JRAc",
-      "publishedAt": "2026-12-09T08:23:24.482451+00:00"
+      "publishedAt": "2026-12-11T04:57:10.462067+00:00"
     },
-    "latestPublishedAt": "2026-12-09T08:23:24.482451+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:10.462067+00:00",
     "mainCategory": "日本の花火厳選",
-    "averageViews": 21357,
-    "engagementRate": 0.13,
+    "averageViews": 21406,
+    "engagementRate": 0.1,
     "channelType": "creator",
     "rankByViews": 74,
-    "rankByComments": 70,
+    "rankByComments": 78,
     "rankByAverageViews": 72
   },
   {
-    "id": "ch_895417",
+    "id": "ch_934685",
     "name": "芒果TV音乐 MangoTV Music",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCwnDGKPgpRsJUjuSGhATAmg",
@@ -2470,11 +2471,11 @@
     "engagementRate": 0.12,
     "channelType": "media",
     "rankByViews": 75,
-    "rankByComments": 77,
+    "rankByComments": 76,
     "rankByAverageViews": 73
   },
   {
-    "id": "ch_988660",
+    "id": "ch_493526",
     "name": "RUPRECXNTA - Topic",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCMeBL9K1FrrQPlTEa_qZ8vA",
@@ -2500,11 +2501,11 @@
     "engagementRate": 0.14,
     "channelType": "creator",
     "rankByViews": 76,
-    "rankByComments": 71,
+    "rankByComments": 70,
     "rankByAverageViews": 74
   },
   {
-    "id": "ch_375051",
+    "id": "ch_839229",
     "name": "青云剧场short-drama",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCqVCnpiy8ZYQOx15vmlJzkQ",
@@ -2530,11 +2531,11 @@
     "engagementRate": 0.06,
     "channelType": "creator",
     "rankByViews": 77,
-    "rankByComments": 103,
+    "rankByComments": 105,
     "rankByAverageViews": 75
   },
   {
-    "id": "ch_204711",
+    "id": "ch_891315",
     "name": "カメラのキタムラ",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCuPvM83uruscoLX9Kz88yCw",
@@ -2564,7 +2565,7 @@
     "rankByAverageViews": 76
   },
   {
-    "id": "ch_992015",
+    "id": "ch_537640",
     "name": "Firework Lovers",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCIsVsu0DybzJX1QHMDtZUuA",
@@ -2594,7 +2595,7 @@
     "rankByAverageViews": 77
   },
   {
-    "id": "ch_469678",
+    "id": "ch_844294",
     "name": "The Infinity Rohit",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCJaj_nKNmJuzg3Bmwh4WkVg",
@@ -2621,18 +2622,18 @@
     "engagementRate": 0.17,
     "channelType": "creator",
     "rankByViews": 80,
-    "rankByComments": 75,
+    "rankByComments": 74,
     "rankByAverageViews": 87
   },
   {
-    "id": "ch_90781",
+    "id": "ch_28016",
     "name": "Studio Kama",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCpRvTiOsPOE-xjWniNbBxtA",
     "thumbnailUrl": "https://i.ytimg.com/vi/kOfkqxAF8MI/hqdefault.jpg",
     "videoCount": 3,
-    "totalViews": 15232,
-    "totalComments": 34,
+    "totalViews": 15238,
+    "totalComments": 46,
     "videoIds": [
       "yt_kOfkqxAF8MI",
       "yt_aT4DrBaNqfE",
@@ -2642,22 +2643,22 @@
       "id": "yt_kOfkqxAF8MI",
       "title": "【4K】かごしま錦江湾サマーナイト大花火大会 -2026-",
       "thumbnailUrl": "https://i.ytimg.com/vi/kOfkqxAF8MI/hqdefault.jpg",
-      "viewCount": 13338,
-      "commentCount": 9,
+      "viewCount": 13344,
+      "commentCount": 21,
       "videoUrl": "https://www.youtube.com/watch?v=kOfkqxAF8MI",
-      "publishedAt": "2026-12-09T08:23:21.905946+00:00"
+      "publishedAt": "2026-12-11T04:57:07.631734+00:00"
     },
-    "latestPublishedAt": "2026-12-09T08:23:21.905946+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:07.631734+00:00",
     "mainCategory": "全国有名花火大会",
-    "averageViews": 5077,
-    "engagementRate": 0.22,
+    "averageViews": 5079,
+    "engagementRate": 0.3,
     "channelType": "creator",
     "rankByViews": 81,
-    "rankByComments": 62,
+    "rankByComments": 55,
     "rankByAverageViews": 94
   },
   {
-    "id": "ch_184376",
+    "id": "ch_490531",
     "name": "CHILL OUT PLANET2",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCeXo2Z02AnsCAnLEhgye71w",
@@ -2683,18 +2684,18 @@
     "engagementRate": 0.06,
     "channelType": "creator",
     "rankByViews": 82,
-    "rankByComments": 109,
+    "rankByComments": 111,
     "rankByAverageViews": 78
   },
   {
-    "id": "ch_274323",
+    "id": "ch_860323",
     "name": "船長のロープワーク Captain's Ropework",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UClTzSRr62DniltTj6NdPdAg",
     "thumbnailUrl": "https://i.ytimg.com/vi/akXXpHCP9FA/hqdefault.jpg",
     "videoCount": 1,
-    "totalViews": 14333,
-    "totalComments": 19,
+    "totalViews": 14352,
+    "totalComments": 21,
     "videoIds": [
       "yt_akXXpHCP9FA"
     ],
@@ -2702,22 +2703,22 @@
       "id": "yt_akXXpHCP9FA",
       "title": "【船から観る】東京•隅田川花火大会2026【4K•HDR】圧巻のフィナーレ",
       "thumbnailUrl": "https://i.ytimg.com/vi/akXXpHCP9FA/hqdefault.jpg",
-      "viewCount": 14333,
-      "commentCount": 19,
+      "viewCount": 14352,
+      "commentCount": 21,
       "videoUrl": "https://www.youtube.com/watch?v=akXXpHCP9FA",
-      "publishedAt": "2026-12-10T01:54:59.784705+00:00"
+      "publishedAt": "2026-12-11T04:57:09.771162+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:54:59.784705+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:09.771162+00:00",
     "mainCategory": "隅田川花火大会",
-    "averageViews": 14333,
-    "engagementRate": 0.13,
+    "averageViews": 14352,
+    "engagementRate": 0.15,
     "channelType": "creator",
     "rankByViews": 83,
-    "rankByComments": 85,
+    "rankByComments": 80,
     "rankByAverageViews": 80
   },
   {
-    "id": "ch_739246",
+    "id": "ch_576274",
     "name": "みんなでちんあなご",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCEoAel9rJb9x5S_kGOJgZig",
@@ -2743,11 +2744,11 @@
     "engagementRate": 0.15,
     "channelType": "creator",
     "rankByViews": 84,
-    "rankByComments": 82,
+    "rankByComments": 83,
     "rankByAverageViews": 81
   },
   {
-    "id": "ch_378950",
+    "id": "ch_27946",
     "name": "YouYou",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCx9lbUd6R6dV44JwbpXJVsA",
@@ -2773,11 +2774,11 @@
     "engagementRate": 0.08,
     "channelType": "creator",
     "rankByViews": 85,
-    "rankByComments": 110,
+    "rankByComments": 112,
     "rankByAverageViews": 82
   },
   {
-    "id": "ch_960131",
+    "id": "ch_929300",
     "name": "Beautiful Japan-TV",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC3BSEOPDiYPzAmjKBpmJ5UA",
@@ -2803,11 +2804,11 @@
     "engagementRate": 0.07,
     "channelType": "media",
     "rankByViews": 86,
-    "rankByComments": 113,
+    "rankByComments": 115,
     "rankByAverageViews": 83
   },
   {
-    "id": "ch_738285",
+    "id": "ch_438265",
     "name": "Neon NuFreeza",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCthnizIhoqn4zzbxNvOG3HA",
@@ -2833,11 +2834,11 @@
     "engagementRate": 0.09,
     "channelType": "creator",
     "rankByViews": 87,
-    "rankByComments": 111,
+    "rankByComments": 113,
     "rankByAverageViews": 84
   },
   {
-    "id": "ch_546432",
+    "id": "ch_568884",
     "name": "Aakash",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCdc5Wt-wAncciz9rNXtc2RQ",
@@ -2865,11 +2866,11 @@
     "engagementRate": 0.27,
     "channelType": "creator",
     "rankByViews": 88,
-    "rankByComments": 72,
+    "rankByComments": 71,
     "rankByAverageViews": 98
   },
   {
-    "id": "ch_50963",
+    "id": "ch_992751",
     "name": "Kurohana66",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCZgeTM2z1Vi3H9KlIwWC9dQ",
@@ -2895,11 +2896,11 @@
     "engagementRate": 0.13,
     "channelType": "creator",
     "rankByViews": 89,
-    "rankByComments": 104,
+    "rankByComments": 106,
     "rankByAverageViews": 85
   },
   {
-    "id": "ch_573712",
+    "id": "ch_75969",
     "name": "WALKER JAPAN 4k",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCmLh-Ixzv3hClQRWCH0oh2Q",
@@ -2925,11 +2926,11 @@
     "engagementRate": 0.05,
     "channelType": "media",
     "rankByViews": 90,
-    "rankByComments": 122,
+    "rankByComments": 125,
     "rankByAverageViews": 88
   },
   {
-    "id": "ch_933762",
+    "id": "ch_886254",
     "name": "kibunya123",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC9BDZ2XI3Kmv8AblQp_Fu7A",
@@ -2959,7 +2960,7 @@
     "rankByAverageViews": 89
   },
   {
-    "id": "ch_494974",
+    "id": "ch_551727",
     "name": "RIZIN【ブルーインパルスのならではチャンネル】",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCtp-l4esuNbGu7PPAnzF3TQ",
@@ -2989,7 +2990,7 @@
     "rankByAverageViews": 90
   },
   {
-    "id": "ch_213130",
+    "id": "ch_763777",
     "name": "Yun",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCdNMIIoKhAjW1UYJhhB8Hfw",
@@ -3015,11 +3016,11 @@
     "engagementRate": 0.19,
     "channelType": "creator",
     "rankByViews": 93,
-    "rankByComments": 105,
+    "rankByComments": 107,
     "rankByAverageViews": 91
   },
   {
-    "id": "ch_736720",
+    "id": "ch_256455",
     "name": "HB-TN",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCrNlnHPqsP-rO52sHCc-M3w",
@@ -3049,7 +3050,7 @@
     "rankByAverageViews": 92
   },
   {
-    "id": "ch_11668",
+    "id": "ch_227979",
     "name": "ゆあさの休日。",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCf_ead0-fXmJDx9C_xBmJxQ",
@@ -3079,7 +3080,7 @@
     "rankByAverageViews": 93
   },
   {
-    "id": "ch_783027",
+    "id": "ch_705429",
     "name": "daizu29",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCsM3QtyMC8vsnLOcR929WYQ",
@@ -3105,11 +3106,11 @@
     "engagementRate": 0.43,
     "channelType": "creator",
     "rankByViews": 96,
-    "rankByComments": 80,
+    "rankByComments": 81,
     "rankByAverageViews": 95
   },
   {
-    "id": "ch_390480",
+    "id": "ch_429267",
     "name": "中京テレビNEWS",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCxiRdfyH0FtFCRZTRfRsdsA",
@@ -3135,11 +3136,11 @@
     "engagementRate": 0.13,
     "channelType": "media",
     "rankByViews": 97,
-    "rankByComments": 118,
+    "rankByComments": 121,
     "rankByAverageViews": 96
   },
   {
-    "id": "ch_578262",
+    "id": "ch_138032",
     "name": "Y&L STRIKE",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCzRTd1lM3hER_Fvrc42AAFw",
@@ -3165,18 +3166,18 @@
     "engagementRate": 0.26,
     "channelType": "creator",
     "rankByViews": 98,
-    "rankByComments": 106,
+    "rankByComments": 108,
     "rankByAverageViews": 97
   },
   {
-    "id": "ch_600181",
+    "id": "ch_654345",
     "name": "nagaokahanabi",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCt7QSdNITWlwCqmBm99lQtw",
     "thumbnailUrl": "https://i.ytimg.com/vi/bIn_D1ItVkU/hqdefault.jpg",
     "videoCount": 15,
     "totalViews": 3376,
-    "totalComments": 114,
+    "totalComments": 69,
     "videoIds": [
       "yt_haFDEbsRVfI",
       "yt_9JhPYjFNnxU",
@@ -3199,21 +3200,21 @@
       "title": "2016年8月2日 長岡まつり大花火大会 復興祈願花火「フェニックス」／フェニックス２０１６",
       "thumbnailUrl": "https://i.ytimg.com/vi/bIn_D1ItVkU/hqdefault.jpg",
       "viewCount": 885,
-      "commentCount": 10,
+      "commentCount": 4,
       "videoUrl": "https://www.youtube.com/watch?v=bIn_D1ItVkU",
       "publishedAt": "2016-08-02T15:08:27+00:00"
     },
     "latestPublishedAt": "2016-08-05T10:25:37+00:00",
     "mainCategory": "長岡まつり大花火大会",
     "averageViews": 225,
-    "engagementRate": 3.38,
+    "engagementRate": 2.04,
     "channelType": "creator",
     "rankByViews": 99,
-    "rankByComments": 39,
-    "rankByAverageViews": 124
+    "rankByComments": 49,
+    "rankByAverageViews": 125
   },
   {
-    "id": "ch_464107",
+    "id": "ch_273992",
     "name": "I_ha__to ",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC8QbUwuId-VEbyGLJTrR4iw",
@@ -3243,7 +3244,7 @@
     "rankByAverageViews": 99
   },
   {
-    "id": "ch_64556",
+    "id": "ch_304125",
     "name": "初恋シアター",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC09WY1eTmw2nXv8_eXWRl3w",
@@ -3273,7 +3274,7 @@
     "rankByAverageViews": 100
   },
   {
-    "id": "ch_390651",
+    "id": "ch_200402",
     "name": "【公式】HOME広島ニュース",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCRnFGOp_mjaCYEhMzsE2iHA",
@@ -3299,11 +3300,11 @@
     "engagementRate": 0.21,
     "channelType": "official",
     "rankByViews": 102,
-    "rankByComments": 119,
+    "rankByComments": 122,
     "rankByAverageViews": 101
   },
   {
-    "id": "ch_270271",
+    "id": "ch_563711",
     "name": "日本の花火 景色 -Japanese Fireworks Scenery-",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCqb8r20i4lPMxn-e7xA0cKg",
@@ -3330,11 +3331,11 @@
     "engagementRate": 0.81,
     "channelType": "media",
     "rankByViews": 103,
-    "rankByComments": 81,
+    "rankByComments": 82,
     "rankByAverageViews": 108
   },
   {
-    "id": "ch_180515",
+    "id": "ch_32687",
     "name": "soar的360旅行",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCDNtsC8HRfhnEAiGTUg94eg",
@@ -3364,7 +3365,7 @@
     "rankByAverageViews": 102
   },
   {
-    "id": "ch_558262",
+    "id": "ch_922897",
     "name": "kinokhronika7777 / キノフロニカ",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCVkYSribAjCOAgPW0qnX4wA",
@@ -3390,11 +3391,11 @@
     "engagementRate": 1.07,
     "channelType": "creator",
     "rankByViews": 105,
-    "rankByComments": 83,
+    "rankByComments": 84,
     "rankByAverageViews": 103
   },
   {
-    "id": "ch_488344",
+    "id": "ch_446203",
     "name": "RYU INAKA",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCYlWZyl88TmPLI9MTSjh19g",
@@ -3420,11 +3421,11 @@
     "engagementRate": 1.1,
     "channelType": "creator",
     "rankByViews": 106,
-    "rankByComments": 84,
+    "rankByComments": 85,
     "rankByAverageViews": 104
   },
   {
-    "id": "ch_356684",
+    "id": "ch_624764",
     "name": "ひろ",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCsegOrdxcgyUj0XnNhwh8tg",
@@ -3454,7 +3455,7 @@
     "rankByAverageViews": 105
   },
   {
-    "id": "ch_371505",
+    "id": "ch_505162",
     "name": "Lyndsay Crapdashian and 2 more",
     "platform": "youtube",
     "url": "https://www.youtube.com/results?search_query=Lyndsay%20Crapdashian%20and%202%20more",
@@ -3480,11 +3481,11 @@
     "engagementRate": 0.21,
     "channelType": "creator",
     "rankByViews": 108,
-    "rankByComments": 125,
+    "rankByComments": 128,
     "rankByAverageViews": 106
   },
   {
-    "id": "ch_618731",
+    "id": "ch_689765",
     "name": "Juyoh Stream",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC3DrGPmCHsrionkmduqX0qg",
@@ -3510,11 +3511,11 @@
     "engagementRate": 0.6,
     "channelType": "creator",
     "rankByViews": 109,
-    "rankByComments": 114,
+    "rankByComments": 116,
     "rankByAverageViews": 107
   },
   {
-    "id": "ch_392858",
+    "id": "ch_15485",
     "name": "東京トホホ倶楽部",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCjjP77C7kkg8_z7tI-yFkcA",
@@ -3544,7 +3545,7 @@
     "rankByAverageViews": 109
   },
   {
-    "id": "ch_288047",
+    "id": "ch_338086",
     "name": "Kozy",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCIYPiLyNtBY357abrZnzaVw",
@@ -3570,11 +3571,11 @@
     "engagementRate": 0.44,
     "channelType": "creator",
     "rankByViews": 111,
-    "rankByComments": 120,
+    "rankByComments": 123,
     "rankByAverageViews": 110
   },
   {
-    "id": "ch_880139",
+    "id": "ch_264801",
     "name": "ぶら旅　〜ぶらっと気ままな旅動画〜",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCjcHmav5kZvgxYuvXQ0HeMA",
@@ -3600,11 +3601,11 @@
     "engagementRate": 0.09,
     "channelType": "creator",
     "rankByViews": 112,
-    "rankByComments": 130,
+    "rankByComments": 132,
     "rankByAverageViews": 111
   },
   {
-    "id": "ch_869540",
+    "id": "ch_948768",
     "name": "ドローンスクール東京グループ",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCvPGGMMfEVrQ4Pmub5QpYlQ",
@@ -3634,7 +3635,7 @@
     "rankByAverageViews": 112
   },
   {
-    "id": "ch_382097",
+    "id": "ch_864473",
     "name": "Prabhavathy Makeup Artist",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCK0Et9TtB4X51me54L6n-4Q",
@@ -3660,11 +3661,11 @@
     "engagementRate": 1.22,
     "channelType": "creator",
     "rankByViews": 114,
-    "rankByComments": 112,
+    "rankByComments": 114,
     "rankByAverageViews": 113
   },
   {
-    "id": "ch_478782",
+    "id": "ch_407393",
     "name": "IndianPyro FireworksFreak",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UClAQiItQ90mgkQ-QvSG6o6Q",
@@ -3690,18 +3691,18 @@
     "engagementRate": 0.41,
     "channelType": "creator",
     "rankByViews": 115,
-    "rankByComments": 126,
+    "rankByComments": 129,
     "rankByAverageViews": 114
   },
   {
-    "id": "ch_990984",
+    "id": "ch_599858",
     "name": "MELLOW",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCUjwQKPC8UgOl8QzsUhj2wg",
     "thumbnailUrl": "https://i.ytimg.com/vi/c8Eiu8gQpu0/hqdefault.jpg",
     "videoCount": 1,
     "totalViews": 725,
-    "totalComments": 1,
+    "totalComments": 13,
     "videoIds": [
       "yt_c8Eiu8gQpu0"
     ],
@@ -3710,28 +3711,28 @@
       "title": "[4K]横浜みなとみらい 花火大会 2022 | 絶景２万発",
       "thumbnailUrl": "https://i.ytimg.com/vi/c8Eiu8gQpu0/hqdefault.jpg",
       "viewCount": 725,
-      "commentCount": 1,
+      "commentCount": 13,
       "videoUrl": "https://www.youtube.com/watch?v=c8Eiu8gQpu0",
-      "publishedAt": "2026-12-04T11:56:17.305144+00:00"
+      "publishedAt": "2026-12-11T04:57:07.631846+00:00"
     },
-    "latestPublishedAt": "2026-12-04T11:56:17.305144+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:07.631846+00:00",
     "mainCategory": "全国有名花火大会",
     "averageViews": 725,
-    "engagementRate": 0.14,
+    "engagementRate": 1.79,
     "channelType": "creator",
     "rankByViews": 116,
-    "rankByComments": 131,
+    "rankByComments": 102,
     "rankByAverageViews": 115
   },
   {
-    "id": "ch_433114",
+    "id": "ch_699391",
     "name": "simonmossad",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCDyyWi4UtcWW4_3oY8RNC1w",
     "thumbnailUrl": "https://i.ytimg.com/vi/RQZYI5jPn_M/hqdefault.jpg",
     "videoCount": 1,
-    "totalViews": 664,
-    "totalComments": 2,
+    "totalViews": 673,
+    "totalComments": 8,
     "videoIds": [
       "yt_RQZYI5jPn_M"
     ],
@@ -3739,22 +3740,22 @@
       "id": "yt_RQZYI5jPn_M",
       "title": "2026 隅田川花火大会 ノーカット全編",
       "thumbnailUrl": "https://i.ytimg.com/vi/RQZYI5jPn_M/hqdefault.jpg",
-      "viewCount": 664,
-      "commentCount": 2,
+      "viewCount": 673,
+      "commentCount": 8,
       "videoUrl": "https://www.youtube.com/watch?v=RQZYI5jPn_M",
-      "publishedAt": "2026-12-10T01:54:59.784751+00:00"
+      "publishedAt": "2026-12-11T04:57:09.771218+00:00"
     },
-    "latestPublishedAt": "2026-12-10T01:54:59.784751+00:00",
+    "latestPublishedAt": "2026-12-11T04:57:09.771218+00:00",
     "mainCategory": "隅田川花火大会",
-    "averageViews": 664,
-    "engagementRate": 0.3,
+    "averageViews": 673,
+    "engagementRate": 1.19,
     "channelType": "creator",
     "rankByViews": 117,
-    "rankByComments": 128,
+    "rankByComments": 117,
     "rankByAverageViews": 116
   },
   {
-    "id": "ch_717464",
+    "id": "ch_992582",
     "name": "Daiichi-TV NEWS",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCNGwxGuezr6aSAn9IYk4F1Q",
@@ -3780,11 +3781,41 @@
     "engagementRate": 0.52,
     "channelType": "media",
     "rankByViews": 118,
-    "rankByComments": 127,
+    "rankByComments": 130,
     "rankByAverageViews": 117
   },
   {
-    "id": "ch_503110",
+    "id": "ch_415048",
+    "name": "桜夏幹",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/channel/UCmlSNuzAMaUiu4Duqlm8Cqw",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Bf5j_ocboe4/hqdefault.jpg",
+    "videoCount": 1,
+    "totalViews": 570,
+    "totalComments": 12,
+    "videoIds": [
+      "yt_Bf5j_ocboe4"
+    ],
+    "topVideo": {
+      "id": "yt_Bf5j_ocboe4",
+      "title": "大曲の花火 大会提供花火2026 「栄光の賛歌」",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Bf5j_ocboe4/hqdefault.jpg",
+      "viewCount": 570,
+      "commentCount": 12,
+      "videoUrl": "https://www.youtube.com/watch?v=Bf5j_ocboe4",
+      "publishedAt": "2026-12-11T04:57:09.106067+00:00"
+    },
+    "latestPublishedAt": "2026-12-11T04:57:09.106067+00:00",
+    "mainCategory": "大曲の花火（全国花火競技大会）",
+    "averageViews": 570,
+    "engagementRate": 2.11,
+    "channelType": "creator",
+    "rankByViews": 119,
+    "rankByComments": 103,
+    "rankByAverageViews": 118
+  },
+  {
+    "id": "ch_117562",
     "name": "ともあきの等身大チャンネル。",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCalfAEUO_V9jEskQI5hFyXw",
@@ -3809,12 +3840,12 @@
     "averageViews": 456,
     "engagementRate": 2.19,
     "channelType": "creator",
-    "rankByViews": 119,
-    "rankByComments": 107,
-    "rankByAverageViews": 118
+    "rankByViews": 120,
+    "rankByComments": 109,
+    "rankByAverageViews": 119
   },
   {
-    "id": "ch_311469",
+    "id": "ch_322206",
     "name": "FIREWORKSLOVER_SARVESH",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCYXnD85stE3tBg5I33HmoPg",
@@ -3839,12 +3870,12 @@
     "averageViews": 433,
     "engagementRate": 1.62,
     "channelType": "creator",
-    "rankByViews": 120,
-    "rankByComments": 116,
-    "rankByAverageViews": 119
+    "rankByViews": 121,
+    "rankByComments": 119,
+    "rankByAverageViews": 120
   },
   {
-    "id": "ch_509964",
+    "id": "ch_81642",
     "name": "Higumin ひぐみんの日常",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCeC-vPFoZa1G5nb_UcReYVw",
@@ -3869,12 +3900,12 @@
     "averageViews": 351,
     "engagementRate": 4.56,
     "channelType": "creator",
-    "rankByViews": 121,
+    "rankByViews": 122,
     "rankByComments": 93,
-    "rankByAverageViews": 120
+    "rankByAverageViews": 121
   },
   {
-    "id": "ch_280395",
+    "id": "ch_336861",
     "name": "Saha Entertainment TV",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCFL5PaI43KHfiK5wDu6KKDA",
@@ -3899,12 +3930,12 @@
     "averageViews": 294,
     "engagementRate": 4.08,
     "channelType": "media",
-    "rankByViews": 122,
-    "rankByComments": 102,
-    "rankByAverageViews": 121
+    "rankByViews": 123,
+    "rankByComments": 104,
+    "rankByAverageViews": 122
   },
   {
-    "id": "ch_673573",
+    "id": "ch_612253",
     "name": "異日常の案内人 　",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCULA18gqNWSiu-sh4dBIH4w",
@@ -3929,12 +3960,12 @@
     "averageViews": 281,
     "engagementRate": 2.49,
     "channelType": "creator",
-    "rankByViews": 123,
-    "rankByComments": 117,
-    "rankByAverageViews": 122
+    "rankByViews": 124,
+    "rankByComments": 120,
+    "rankByAverageViews": 123
   },
   {
-    "id": "ch_899345",
+    "id": "ch_105166",
     "name": "Afnan's Brother",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCd01LEM5s_0hP8DXpu4Qd1Q",
@@ -3959,12 +3990,12 @@
     "averageViews": 260,
     "engagementRate": 3.85,
     "channelType": "creator",
-    "rankByViews": 124,
-    "rankByComments": 108,
-    "rankByAverageViews": 123
+    "rankByViews": 125,
+    "rankByComments": 110,
+    "rankByAverageViews": 124
   },
   {
-    "id": "ch_385129",
+    "id": "ch_178565",
     "name": "STARstreamer YOSUKE",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCaHUGwcLfcGXai_D0nwluRw",
@@ -3989,12 +4020,12 @@
     "averageViews": 207,
     "engagementRate": 3.86,
     "channelType": "creator",
-    "rankByViews": 125,
-    "rankByComments": 115,
-    "rankByAverageViews": 125
+    "rankByViews": 126,
+    "rankByComments": 118,
+    "rankByAverageViews": 126
   },
   {
-    "id": "ch_660790",
+    "id": "ch_454645",
     "name": "高田屋公平 Takadaya Kouhei Marboh",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCIGilXLSQfqpiIDgXsswfLQ",
@@ -4019,12 +4050,12 @@
     "averageViews": 166,
     "engagementRate": 8.43,
     "channelType": "creator",
-    "rankByViews": 126,
+    "rankByViews": 127,
     "rankByComments": 100,
-    "rankByAverageViews": 126
+    "rankByAverageViews": 127
   },
   {
-    "id": "ch_572753",
+    "id": "ch_548171",
     "name": "🐲Dragon【龍】",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC9DczPaa7UwzIOOK9O4qzLA",
@@ -4049,12 +4080,12 @@
     "averageViews": 162,
     "engagementRate": 2.47,
     "channelType": "creator",
-    "rankByViews": 127,
-    "rankByComments": 123,
-    "rankByAverageViews": 127
+    "rankByViews": 128,
+    "rankByComments": 126,
+    "rankByAverageViews": 128
   },
   {
-    "id": "ch_400459",
+    "id": "ch_564642",
     "name": "सत्य ही सत्य है ",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCfAva9TDNzXA2eQWEjrK5hw",
@@ -4079,12 +4110,12 @@
     "averageViews": 98,
     "engagementRate": 5.1,
     "channelType": "creator",
-    "rankByViews": 128,
-    "rankByComments": 121,
-    "rankByAverageViews": 128
+    "rankByViews": 129,
+    "rankByComments": 124,
+    "rankByAverageViews": 129
   },
   {
-    "id": "ch_838709",
+    "id": "ch_381981",
     "name": "あかりんTV",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCtOuRUDnSPvFrm7GdLjTsgg",
@@ -4109,12 +4140,12 @@
     "averageViews": 57,
     "engagementRate": 31.58,
     "channelType": "media",
-    "rankByViews": 129,
+    "rankByViews": 130,
     "rankByComments": 87,
-    "rankByAverageViews": 129
+    "rankByAverageViews": 130
   },
   {
-    "id": "ch_782851",
+    "id": "ch_238920",
     "name": "Khoa Vo",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCMH54WUxCW1iIHW7yW2GWHw",
@@ -4139,12 +4170,12 @@
     "averageViews": 48,
     "engagementRate": 8.33,
     "channelType": "creator",
-    "rankByViews": 130,
-    "rankByComments": 124,
-    "rankByAverageViews": 130
+    "rankByViews": 131,
+    "rankByComments": 127,
+    "rankByAverageViews": 131
   },
   {
-    "id": "ch_723523",
+    "id": "ch_457787",
     "name": "Cjquintoph",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCSRNLb9ph5zR2kgtmGi0dEw",
@@ -4169,12 +4200,12 @@
     "averageViews": 44,
     "engagementRate": 0.0,
     "channelType": "creator",
-    "rankByViews": 131,
-    "rankByComments": 132,
-    "rankByAverageViews": 131
+    "rankByViews": 132,
+    "rankByComments": 133,
+    "rankByAverageViews": 132
   },
   {
-    "id": "ch_997595",
+    "id": "ch_668383",
     "name": "Sevensmith Scenery Channel",
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCsY_zgNq3HNVbBF63p0C_-A",
@@ -4199,8 +4230,8 @@
     "averageViews": 4,
     "engagementRate": 50.0,
     "channelType": "creator",
-    "rankByViews": 132,
-    "rankByComments": 129,
-    "rankByAverageViews": 132
+    "rankByViews": 133,
+    "rankByComments": 131,
+    "rankByAverageViews": 133
   }
 ]
